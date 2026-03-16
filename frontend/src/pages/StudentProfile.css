@@ -1,0 +1,378 @@
+/* ============================================================
+   StudentProfile.css — Premium Profile Page
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.profile-page {
+    min-height: 100vh;
+    background: #F9FAFB;
+    font-family: 'Inter', sans-serif;
+    padding-bottom: 4rem;
+}
+
+/* ── Cover Banner ─────────────────────────────────────────── */
+.profile-cover {
+    height: 200px;
+    background: linear-gradient(135deg, #1e3a5f 0%, #2563EB 55%, #7C3AED 100%);
+    position: relative;
+}
+.profile-cover-pattern {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.08) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 20%, rgba(255,255,255,0.06) 0%, transparent 40%);
+}
+
+/* ── Content wrapper ──────────────────────────────────────── */
+.profile-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* ── Avatar area ──────────────────────────────────────────── */
+.profile-avatar-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-top: -48px;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.profile-avatar-wrap {
+    position: relative;
+}
+.profile-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    object-fit: cover;
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: white;
+}
+.profile-avatar-edit {
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+    width: 26px;
+    height: 26px;
+    background: #2563EB;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 0.6rem;
+    color: white;
+}
+.profile-header-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+.profile-action-btn {
+    padding: 0.55rem 1.1rem;
+    border-radius: 0.45rem;
+    font-size: 0.875rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.profile-action-btn.primary {
+    background: #2563EB;
+    color: white;
+}
+.profile-action-btn.primary:hover { background: #1D4ED8; }
+.profile-action-btn.secondary {
+    background: white;
+    color: #374151;
+    border: 1.5px solid #E5E7EB;
+}
+.profile-action-btn.secondary:hover { border-color: #9CA3AF; }
+.profile-action-btn.danger {
+    background: #FEF2F2;
+    color: #DC2626;
+    border: 1.5px solid #FECACA;
+}
+.profile-action-btn.danger:hover { background: #FEE2E2; }
+
+/* ── Name area ──────────────────────────────────────────── */
+.profile-name-row {
+    margin-bottom: 1.5rem;
+}
+.profile-name {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.2rem;
+}
+.profile-email {
+    font-size: 0.9rem;
+    color: #6B7280;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.profile-verified {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    background: #D1FAE5;
+    color: #065F46;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.15rem 0.55rem;
+    border-radius: 2rem;
+    margin-left: 0.5rem;
+}
+
+/* ── Stats Bar ──────────────────────────────────────────── */
+.profile-stats-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.profile-stat-box {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 0.875rem;
+    padding: 1.1rem 1.25rem;
+    text-align: center;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.profile-stat-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+.profile-stat-value {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.2rem;
+}
+.profile-stat-label {
+    font-size: 0.78rem;
+    color: #6B7280;
+    font-weight: 500;
+}
+.profile-stat-icon {
+    font-size: 1.4rem;
+    margin-bottom: 0.4rem;
+}
+
+/* ── Tabs ──────────────────────────────────────────────── */
+.profile-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid #E5E7EB;
+    margin-bottom: 2rem;
+}
+.profile-tab-btn {
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #6B7280;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: -1px;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+.profile-tab-btn:hover { color: #374151; }
+.profile-tab-btn.active { color: #2563EB; border-bottom-color: #2563EB; }
+
+/* ── Cards ─────────────────────────────────────────────── */
+.profile-card {
+    background: white;
+    border: 1px solid #E5E7EB;
+    border-radius: 0.875rem;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+.profile-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Form elements */
+.profile-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.profile-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+.profile-form-group.full { grid-column: 1 / -1; }
+.profile-form-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #374151;
+}
+.profile-form-input {
+    padding: 0.65rem 0.9rem;
+    border: 1.5px solid #E5E7EB;
+    border-radius: 0.45rem;
+    font-size: 0.875rem;
+    color: #111827;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s;
+    background: white;
+    outline: none;
+}
+.profile-form-input:focus { border-color: #2563EB; box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+.profile-form-input:disabled { background: #F9FAFB; color: #6B7280; cursor: not-allowed; }
+.profile-form-hint { font-size: 0.75rem; color: #9CA3AF; }
+
+/* ── Achievement badges ─────────────────────────────────── */
+.badges-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0.875rem;
+}
+.badge-item {
+    background: #F9FAFB;
+    border: 1.5px solid #E5E7EB;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    text-align: center;
+    transition: all 0.2s;
+    position: relative;
+}
+.badge-item.earned {
+    border-color: #FCD34D;
+    background: linear-gradient(145deg, #FFFBEB, #FEF3C7);
+}
+.badge-item.locked { opacity: 0.45; filter: grayscale(1); }
+.badge-icon { font-size: 2rem; margin-bottom: 0.4rem; display: block; }
+.badge-name { font-size: 0.78rem; font-weight: 700; color: #374151; margin-bottom: 0.15rem; }
+.badge-desc { font-size: 0.72rem; color: #6B7280; }
+.badge-locked-overlay {
+    position: absolute;
+    bottom: 0.4rem;
+    right: 0.4rem;
+    font-size: 0.65rem;
+    color: #9CA3AF;
+}
+
+/* ── Progress course rows ────────────────────────────────── */
+.course-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.875rem 0;
+    border-bottom: 1px solid #F3F4F6;
+}
+.course-progress-row:last-child { border-bottom: none; }
+.course-progress-thumb {
+    width: 44px;
+    height: 44px;
+    border-radius: 0.5rem;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+.course-progress-info { flex: 1; min-width: 0; }
+.course-progress-name { font-size: 0.875rem; font-weight: 700; color: #111827; margin-bottom: 0.3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.course-progress-bar-wrap { background: #E5E7EB; height: 6px; border-radius: 2rem; overflow: hidden; }
+.course-progress-bar-fill { height: 100%; border-radius: 2rem; transition: width 0.5s ease; background: linear-gradient(90deg, #2563EB, #7C3AED); }
+.course-progress-pct { font-size: 0.8rem; font-weight: 700; color: #374151; white-space: nowrap; min-width: 35px; text-align: right; }
+
+/* ── Toggle switch ──────────────────────────────────────── */
+.toggle-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #F3F4F6;
+}
+.toggle-row:last-child { border-bottom: none; }
+.toggle-label { font-size: 0.875rem; color: #374151; font-weight: 500; }
+.toggle-sub   { font-size: 0.78rem; color: #9CA3AF; margin-top: 0.1rem; }
+.toggle-switch {
+    position: relative;
+    width: 40px;
+    height: 22px;
+    flex-shrink: 0;
+}
+.toggle-switch input { opacity: 0; width: 0; height: 0; }
+.toggle-slider {
+    position: absolute;
+    inset: 0;
+    background: #D1D5DB;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.toggle-slider::before {
+    content: '';
+    position: absolute;
+    width: 16px;
+    height: 16px;
+    left: 3px;
+    bottom: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+.toggle-switch input:checked + .toggle-slider { background: #2563EB; }
+.toggle-switch input:checked + .toggle-slider::before { transform: translateX(18px); }
+
+/* ── Save Toast ─────────────────────────────────────────── */
+.profile-toast {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: #10B981;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 700;
+    font-size: 0.875rem;
+    box-shadow: 0 8px 24px rgba(16,185,129,0.3);
+    z-index: 9999;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.3s, transform 0.3s;
+    pointer-events: none;
+}
+.profile-toast.show { opacity: 1; transform: translateY(0); }
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (max-width: 640px) {
+    .profile-stats-bar   { grid-template-columns: repeat(2, 1fr); }
+    .profile-form-grid   { grid-template-columns: 1fr; }
+    .profile-avatar-row  { flex-direction: column; align-items: flex-start; }
+    .badges-grid         { grid-template-columns: repeat(3, 1fr); }
+    .profile-content     { padding: 0 1rem; }
+}
